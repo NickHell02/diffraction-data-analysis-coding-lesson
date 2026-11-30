@@ -1,0 +1,4 @@
+.venv*
+*.png
+!metal_halide_spectrum.png
+!mercury.png
